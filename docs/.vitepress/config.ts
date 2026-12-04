@@ -21,6 +21,7 @@ export default defineConfig({
         },
         socialLinks: [
             // You can add any icon from simple-icons (https://simpleicons.org/):
+            { icon: 'discord', link: 'https://discord.gg/EkVuB5QRzE' },
             { icon: 'github', link: 'https://github.com/umadb-io/umadb' },
         ],
         nav: [
@@ -78,6 +79,8 @@ export default defineConfig({
                     { text: 'Rust', link: '/clients/rust' },
                 ]
             },
+            { text: 'GitHub', link: 'https://github.com/umadb-io/umadb' },
+            { text: 'Discord', link: 'https://discord.gg/EkVuB5QRzE' },
             { text: 'License', link: '/license' },
         ],
         footer: {
