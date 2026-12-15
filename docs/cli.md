@@ -76,7 +76,7 @@ openssl req \
 
 Explanation:
 * `-x509` — creates a self-signed certificate (instead of a CSR).
-* `-newkey` rsa:4096 — generates a new 4096-bit RSA key.
+* `-newkey` ed25519 — generates a new Ed25519 private key for certificate signing and TLS server authentication.
 * `-keyout` server.key — output file for the private key.
 * `-out` server.pem — output file for the certificate.
 * `-days` 365 — validity period (1 year).
